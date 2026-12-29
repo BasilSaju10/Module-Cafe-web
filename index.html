@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Bean Café — Artisanal Coffee, Tea, Drinks & Snacks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/background.css" />
+  <link rel="stylesheet" href="css/banners.css" />
+  <link rel="stylesheet" href="css/billing.css" />
+  <link rel="stylesheet" href="css/feedback.css" />
+</head>
+<body>
+  <!-- Subtle Top Navigation -->
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="32" height="32">
+          <path d="M7 14h18v10a9 9 0 0 1-9 9h0a9 9 0 0 1-9-9V14z" fill="#C68B59" />
+          <path d="M25 16h3a4 4 0 0 1 0 8h-3" fill="none" stroke="#8C5A3C" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M12 10c0-2 2-3 2-5M17 10c0-2 2-3 2-5M22 10c0-2 2-3 2-5" fill="none" stroke="#C68B59" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </span>
+      <span class="brand-name">Velvet Bean</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#order-studio">Menu &amp; Customizer</a>
+      <a href="#bill-section" class="nav-cart-pill">
+        <span>Your Bill</span>
+        <span id="nav-count" class="badge">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- 1. FRONT PAGE HERO WITH MOUSE-REACTIVE ANIMATED PRODUCTS -->
+  <section id="hero" class="hero">
+    <div class="hero-floaters" id="hero-floaters" aria-hidden="true">
+      <div class="floater floater-1" data-depth="0.045">
+        <div class="floater-bob">
+          <svg viewBox="0 0 120 120" width="110" height="110">
+            <ellipse cx="60" cy="102" rx="34" ry="8" fill="#E6D5C3" />
+            <path d="M30 45h56l-6 48a14 14 0 0 1-14 12H50a14 14 0 0 1-14-12l-6-48z" fill="#FFFDF9" stroke="#D7BFA8" stroke-width="3" />
+            <path d="M84 54h11a10 10 0 0 1 0 20H81" fill="none" stroke="#D7BFA8" stroke-width="5" stroke-linecap="round" />
+            <ellipse cx="58" cy="45" rx="28" ry="8" fill="#C68B59" />
+            <path d="M51 44c3-4 11-4 14 0-3 4-11 4-14 0z" fill="#FFF6EC" />
+            <circle cx="48" cy="70" r="2.6" fill="#4A352F" />
+            <circle cx="68" cy="70" r="2.6" fill="#4A352F" />
+            <path d="M54 75q4 4 8 0" fill="none" stroke="#4A352F" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="43" cy="74" r="3.5" fill="#F2B8A2" opacity="0.7" />
+            <circle cx="73" cy="74" r="3.5" fill="#F2B8A2" opacity="0.7" />
+            <path class="steam-line" d="M46 30c-3-7 3-11 0-18" fill="none" stroke="#C68B59" stroke-width="2.5" stroke-linecap="round" />
+            <path class="steam-line delay-1" d="M60 28c-3-7 3-11 0-18" fill="none" stroke="#C68B59" stroke-width="2.5" stroke-linecap="round" />
+            <path class="steam-line delay-2" d="M74 30c-3-7 3-11 0-18" fill="none" stroke="#C68B59" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="floater floater-2" data-depth="0.065">
+        <div class="floater-bob delay-1">
+          <svg viewBox="0 0 110 120" width="96" height="104">
+            <rect x="30" y="34" width="50" height="68" rx="12" fill="#EAF2E8" stroke="#BDD2B6" stroke-width="3" />
+            <rect x="34" y="50" width="42" height="48" rx="8" fill="#A3C49B" />
+            <rect x="40" y="56" width="12" height="12" rx="3" fill="#FFF" opacity="0.65" transform="rotate(-10 46 62)" />
+            <rect x="57" y="64" width="12" height="12" rx="3" fill="#FFF" opacity="0.65" transform="rotate(12 63 70)" />
+            <path d="M58 14L50 92" stroke="#D9A074" stroke-width="5" stroke-linecap="round" />
+            <circle cx="48" cy="80" r="2.2" fill="#3B4F38" />
+            <circle cx="62" cy="80" r="2.2" fill="#3B4F38" />
+            <path d="M52 84q3 3 6 0" fill="none" stroke="#3B4F38" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="floater floater-3" data-depth="0.05">
+        <div class="floater-bob delay-2">
+          <svg viewBox="0 0 120 90" width="100" height="75">
+            <path d="M20 56c10-26 30-34 40-34s30 8 40 34c4 10-8 16-18 10-6-4-14-6-22-6s-16 2-22 6c-10 6-22 0-18-10z" fill="#E6B27C" stroke="#C68B59" stroke-width="3" />
+            <path d="M44 25c-4 12-4 24 0 36M76 25c4 12 4 24 0 36" fill="none" stroke="#C68B59" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="53" cy="45" r="2.2" fill="#5A3E2B" />
+            <circle cx="67" cy="45" r="2.2" fill="#5A3E2B" />
+            <path d="M57 50q3 3 6 0" fill="none" stroke="#5A3E2B" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="floater floater-4" data-depth="0.07">
+        <div class="floater-bob delay-3">
+          <svg viewBox="0 0 110 110" width="98" height="98">
+            <ellipse cx="55" cy="88" rx="30" ry="7" fill="#E6D5C3" />
+            <path d="M28 48h54v16a24 24 0 0 1-24 24h-6a24 24 0 0 1-24-24V48z" fill="#F9E5D8" stroke="#D9A88F" stroke-width="3" />
+            <path d="M82 54h8a7 7 0 0 1 0 14h-8" fill="none" stroke="#D9A88F" stroke-width="4" stroke-linecap="round" />
+            <line x1="65" y1="48" x2="72" y2="66" stroke="#8C5A3C" stroke-width="1.8" />
+            <rect x="67" y="64" width="11" height="12" rx="2" fill="#A4BE7B" />
+            <circle cx="46" cy="66" r="2.2" fill="#4A352F" />
+            <circle cx="58" cy="66" r="2.2" fill="#4A352F" />
+            <path d="M49 71q3 3 6 0" fill="none" stroke="#4A352F" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="floater floater-5" data-depth="0.09">
+        <div class="floater-bob">
+          <svg viewBox="0 0 60 60" width="54" height="54">
+            <ellipse cx="30" cy="30" rx="18" ry="24" transform="rotate(-24 30 30)" fill="#7B5038" />
+            <path d="M22 10c6 12-4 26 8 40" fill="none" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="floater floater-6" data-depth="0.08">
+        <div class="floater-bob delay-2">
+          <svg viewBox="0 0 60 60" width="46" height="46">
+            <ellipse cx="30" cy="30" rx="16" ry="22" transform="rotate(28 30 30)" fill="#9D6B53" />
+            <path d="M36 10c-6 12 4 24-8 38" fill="none" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-pill">Freshly Brewed • Crafted to Order</span>
+      <h1 class="hero-title">Warm Cups, Soft Mornings &amp; <em>Custom Brews</em></h1>
+      <p class="hero-subtitle">
+        Move your cursor to wake up our café favorites, explore 15 animated drinks &amp; warm bakery snacks, customize every order in 3D, and watch your paper bill come alive.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <button id="hero-order-btn" class="hero-order-btn" type="button">
+          <span class="btn-coffee-mascot" aria-hidden="true">
+            <svg viewBox="0 0 56 56" width="44" height="44">
+              <g class="mascot-steam">
+                <path d="M18 14c0-3 3-4 2-7" fill="none" stroke="#FFF6EC" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M27 12c0-3 3-4 2-7" fill="none" stroke="#FFF6EC" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M36 14c0-3 3-4 2-7" fill="none" stroke="#FFF6EC" stroke-width="2.2" stroke-linecap="round" />
+              </g>
+              <g class="mascot-cup">
+                <path d="M11 20h30l-3 22a9 9 0 0 1-9 8H23a9 9 0 0 1-9-8l-3-22z" fill="#FFF8F0" />
+                <path d="M40 24h5a5 5 0 0 1 0 10h-6" fill="none" stroke="#FFF8F0" stroke-width="3.2" stroke-linecap="round" />
+                <ellipse cx="26" cy="20" rx="15" ry="4" fill="#A66E44" />
+                <circle cx="21" cy="33" r="2" fill="#3D2C2E" />
+                <circle cx="31" cy="33" r="2" fill="#3D2C2E" />
+                <path d="M23 37q3 3 6 0" fill="none" stroke="#3D2C2E" stroke-width="1.8" stroke-linecap="round" />
+                <circle cx="17" cy="36" r="2.3" fill="#F4A592" opacity="0.75" />
+                <circle cx="35" cy="36" r="2.3" fill="#F4A592" opacity="0.75" />
+              </g>
+            </svg>
+          </span>
+          <span class="btn-label">
+            <strong>Order Now</strong>
+            <small>Fresh &amp; piping hot</small>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE -->
+  <main id="order-studio" class="studio-layout">
+    <!-- Moving background icons populated by js/background.js -->
+    <div class="menu-bg-floaters" id="studio-bg-floaters" aria-hidden="true"></div>
+
+    <!-- LEFT: CUSTOMIZER & 3-COLUMN SCROLL MENU -->
+    <div class="studio-left">
+      <section class="customizer-card" aria-label="Customize your drink or snack">
+        <div class="customizer-header">
+          <div>
+            <span class="section-tag">Interactive Customizer</span>
+            <h2 id="customizer-title">Customize Masala Chai Tea</h2>
+          </div>
+          <div class="customizer-price-tag">
+            <span>Unit Price</span>
+            <strong id="customizer-price">₹120</strong>
+          </div>
+        </div>
+
+        <div class="customizer-body">
+          <div class="preview-stage">
+            <div id="cup-rotator" class="cup-rotator">
+              <div id="cup-preview-svg" class="cup-preview-svg"></div>
+            </div>
+            <div class="preview-badges" id="preview-badges"></div>
+            <p class="rotate-hint">Change any option to rotate &amp; preview your choice</p>
+          </div>
+
+          <div class="customizer-controls">
+            <div class="control-group">
+              <label>Cup Size</label>
+              <div class="option-pills" data-group="size"></div>
+            </div>
+            <div class="control-group">
+              <label>Sweetness</label>
+              <div class="option-pills" data-group="sugar"></div>
+            </div>
+            <div class="control-group">
+              <label>Brew Strength</label>
+              <div class="option-pills" data-group="strength"></div>
+            </div>
+            <div class="control-group">
+              <label>Flavor Infusion</label>
+              <div class="option-pills flavor-pills" data-group="flavor"></div>
+            </div>
+
+            <div class="customizer-actions">
+              <button type="button" id="add-custom-btn" class="add-custom-btn">
+                <span>Add to Bill</span>
+                <span class="plus-badge">+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section" aria-label="Café Menu">
+        <div class="menu-inner-floaters" id="menu-inner-floaters" aria-hidden="true"></div>
+
+        <div class="menu-header">
+          <div>
+            <span class="section-tag">15 Handcrafted Drinks &amp; Snacks</span>
+            <h2>Explore Our Menu</h2>
+          </div>
+          <div class="category-filters" role="tablist">
+            <button type="button" class="filter-btn active" data-filter="all">All (15)</button>
+            <button type="button" class="filter-btn" data-filter="Coffee">Coffee</button>
+            <button type="button" class="filter-btn" data-filter="Tea">Tea</button>
+            <button type="button" class="filter-btn" data-filter="Drinks">Drinks</button>
+            <button type="button" class="filter-btn" data-filter="Snacks">Snacks</button>
+          </div>
+        </div>
+
+        <p class="menu-tip">Hover over any banner to tilt &amp; animate it. Scroll below to explore all 15 drinks and warm bakery snacks.</p>
+
+        <div class="menu-scroll-container" id="menu-scroll-container">
+          <div class="products-grid" id="products-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- RIGHT: PAPER BILL, TIP TOGGLE, PAYMENT SWITCH & ORDER BUTTON -->
+    <aside id="bill-section" class="studio-right" aria-label="Live Paper Bill">
+      <div class="bill-wrapper">
+        <div class="paper-bill" id="paper-bill">
+          <div class="paper-edge top-edge" aria-hidden="true"></div>
+
+          <div class="bill-pencil" id="bill-pencil" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="44" height="44">
+              <g transform="rotate(-35 32 32)">
+                <rect x="26" y="8" width="12" height="36" rx="2" fill="#F2C97D" stroke="#8C5A3C" stroke-width="2" />
+                <rect x="26" y="8" width="12" height="8" rx="2" fill="#E89A9A" stroke="#8C5A3C" stroke-width="2" />
+                <rect x="26" y="15" width="12" height="4" fill="#D5D5D5" stroke="#8C5A3C" stroke-width="1.5" />
+                <polygon points="26,44 38,44 32,57" fill="#F5DFC6" stroke="#8C5A3C" stroke-width="2" stroke-linejoin="round" />
+                <polygon points="30,52 34,52 32,57" fill="#3D2C2E" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="bill-header">
+            <h3>Velvet Bean Café</h3>
+            <p class="bill-meta">Order #<span id="bill-order-no">VB-408</span> • <span id="bill-date"></span></p>
+            <div class="bill-divider"></div>
+          </div>
+
+          <div class="bill-items-list" id="bill-items-list"></div>
+
+          <div class="bill-divider"></div>
+
+          <div class="bill-totals">
+            <div class="total-row">
+              <span>Subtotal</span>
+              <span id="bill-subtotal">₹0</span>
+            </div>
+            <div class="total-row">
+              <span>Café Tax (5%)</span>
+              <span id="bill-tax">₹0</span>
+            </div>
+
+            <!-- Barista Tip Toggle with Popper Burst -->
+            <div id="tip-bill-box" class="tip-bill-box">
+              <div class="tip-toggle-row">
+                <div class="tip-toggle-left">
+                  <label class="tip-switch-wrap" id="tip-switch-wrap" aria-label="Toggle barista tip">
+                    <input type="checkbox" class="tip-switch-input" id="tip-toggle-input" />
+                    <span class="tip-switch-track">
+                      <span class="tip-switch-knob"></span>
+                    </span>
+                  </label>
+                  <div class="tip-popper-layer" id="tip-popper-layer" aria-hidden="true"></div>
+                  <label for="tip-toggle-input" class="tip-label-text">Barista Tip</label>
+                </div>
+                <span class="tip-amount-value" id="tip-amount-value">₹0</span>
+              </div>
+              <div class="tip-presets" id="tip-presets">
+                <button type="button" class="tip-preset-btn" data-tip="10">₹10</button>
+                <button type="button" class="tip-preset-btn active" data-tip="20">₹20</button>
+                <button type="button" class="tip-preset-btn" data-tip="50">₹50</button>
+              </div>
+            </div>
+
+            <div class="total-row grand-total">
+              <span>Total Payable</span>
+              <span id="bill-total">₹0</span>
+            </div>
+          </div>
+
+          <div class="bill-footer-note">
+            <button type="button" id="clear-bill-btn" class="clear-bill-btn">Clear Bill</button>
+            <span class="thank-note">Thank you for sipping with us ♥</span>
+          </div>
+
+          <div class="paper-edge bottom-edge" aria-hidden="true"></div>
+        </div>
+
+        <div class="checkout-controls">
+          <label class="payment-label">Choose Payment Method</label>
+          <div class="payment-switch" id="payment-switch" role="radiogroup" aria-label="Payment method">
+            <div class="switch-thumb" id="switch-thumb"></div>
+            <button type="button" class="switch-option active" data-method="upi" role="radio" aria-checked="true">
+              <span class="pay-icon">📱</span>
+              <span>UPI</span>
+            </button>
+            <button type="button" class="switch-option" data-method="card" role="radio" aria-checked="false">
+              <span class="pay-icon">💳</span>
+              <span>Card</span>
+            </button>
+            <button type="button" class="switch-option" data-method="cash" role="radio" aria-checked="false">
+              <span class="pay-icon">💵</span>
+              <span>Cash</span>
+            </button>
+          </div>
+
+          <button type="button" id="place-order-btn" class="place-order-btn">
+            <span class="order-btn-inner">
+              <span class="basket-stage" aria-hidden="true">
+                <svg class="falling-cup" viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M5 7h12l-1.5 11a4 4 0 0 1-4 3.5h-1a4 4 0 0 1-4-3.5L5 7z" fill="#FFF8F0" />
+                  <rect x="4" y="5" width="14" height="2.5" rx="1" fill="#DDB892" />
+                </svg>
+                <svg class="basket-svg" viewBox="0 0 32 32" width="26" height="26">
+                  <path d="M6 14h20l-2.5 12a3 3 0 0 1-3 2.5h-9a3 3 0 0 1-3-2.5L6 14z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+                  <path d="M11 14l4-7M21 14l-4-7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                  <line x1="12" y1="19" x2="12" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <line x1="16" y1="19" x2="16" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <line x1="20" y1="19" x2="20" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="order-btn-text">Place Order</span>
+            </span>
+          </button>
+          <p id="order-toast" class="order-toast" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Origami Paper Plane (nose aligned to +X for smooth spiral tracking) -->
+  <div id="paper-plane" class="paper-plane" aria-hidden="true">
+    <svg viewBox="0 0 120 80" width="96" height="64">
+      <defs>
+        <linearGradient id="planeWingTop" x1="0%" y1="0%" x2="100%" y2="50%">
+          <stop offset="0%" stop-color="#FFFDF9" />
+          <stop offset="100%" stop-color="#F7EFE4" />
+        </linearGradient>
+        <linearGradient id="planeFoldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#DEC6AE" />
+          <stop offset="100%" stop-color="#C69D77" />
+        </linearGradient>
+        <linearGradient id="planeWingBot" x1="0%" y1="0%" x2="100%" y2="40%">
+          <stop offset="0%" stop-color="#FAF3EA" />
+          <stop offset="100%" stop-color="#EFE0CE" />
+        </linearGradient>
+      </defs>
+      <polygon points="10,12 116,40 24,41" fill="url(#planeWingTop)" stroke="#B07B52" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="24,41 116,40 20,52" fill="url(#planeFoldDark)" stroke="#A36E45" stroke-width="1.5" stroke-linejoin="round" />
+      <polygon points="20,52 44,47 32,64" fill="#B9845B" stroke="#96613A" stroke-width="1.4" stroke-linejoin="round" />
+      <polygon points="20,52 116,40 12,72" fill="url(#planeWingBot)" stroke="#B07B52" stroke-width="1.8" stroke-linejoin="round" />
+      <line x1="24" y1="41" x2="116" y2="40" stroke="#9C663B" stroke-width="1.3" />
+      <line x1="34" y1="24" x2="66" y2="32" stroke="#D5B99E" stroke-width="1.2" stroke-linecap="round" />
+      <line x1="30" y1="29" x2="54" y2="35" stroke="#D5B99E" stroke-width="1.1" stroke-linecap="round" />
+    </svg>
+  </div>
+
+  <!-- Payment & Feedback Modal -->
+  <div id="payment-modal" class="payment-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card" id="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close payment window">&times;</button>
+
+      <!-- Step 1: Payment Procedure -->
+      <div id="payment-step" class="payment-step">
+        <div class="modal-header">
+          <span class="section-tag">Bill Unfolded</span>
+          <h3 id="modal-title">Complete Your Payment</h3>
+          <p class="modal-amount">Total Due: <strong id="modal-total">₹0</strong></p>
+        </div>
+
+        <div class="modal-bill-recap" id="modal-bill-recap"></div>
+        <div class="payment-visual-box" id="payment-visual-box"></div>
+
+        <button type="button" id="complete-payment-btn" class="complete-payment-btn">
+          Payment Completed
+        </button>
+      </div>
+
+      <!-- Step 2: Green Tick + 5-Star Shiny Rotating Feedback -->
+      <div id="success-step" class="success-step" hidden>
+        <div class="confetti-burst" id="confetti-burst" aria-hidden="true"></div>
+        <div class="tick-wrapper">
+          <svg class="green-tick-svg" viewBox="0 0 120 120" width="92" height="92">
+            <circle class="tick-circle-bg" cx="60" cy="60" r="52" />
+            <circle class="tick-circle" cx="60" cy="60" r="52" />
+            <path class="tick-check" d="M36 62 L53 78 L86 43" />
+          </svg>
+        </div>
+        <h3>Order Confirmed!</h3>
+        <p class="success-msg">Your handcrafted beverages &amp; treats are being freshly prepared.</p>
+        <div class="order-token">Token #<span id="success-token">VB-408</span></div>
+
+        <div id="feedback-box" class="feedback-box">
+          <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+            <defs>
+              <linearGradient id="fbStarGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFE484" />
+                <stop offset="50%" stop-color="#F6B93B" />
+                <stop offset="100%" stop-color="#D68910" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="feedback-form" id="feedback-form">
+            <h4 class="feedback-title">Rate Your Order</h4>
+            <p class="feedback-sub">Tap a star to share how we did</p>
+
+            <div class="star-rating-row" id="star-rating-row" role="radiogroup" aria-label="Star rating">
+              <button type="button" class="fb-star-btn" data-star="1" style="--sd:0s" aria-label="1 star">
+                <svg class="fb-star-svg" viewBox="0 0 24 24"><path class="fb-star-path" d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z" /></svg>
+                <span class="fb-star-glints" aria-hidden="true"></span>
+                <span class="fb-star-tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2.2 6.4L4.9 9L9.8 3.2" /></svg></span>
+              </button>
+              <button type="button" class="fb-star-btn" data-star="2" style="--sd:0.25s" aria-label="2 stars">
+                <svg class="fb-star-svg" viewBox="0 0 24 24"><path class="fb-star-path" d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z" /></svg>
+                <span class="fb-star-glints" aria-hidden="true"></span>
+                <span class="fb-star-tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2.2 6.4L4.9 9L9.8 3.2" /></svg></span>
+              </button>
+              <button type="button" class="fb-star-btn" data-star="3" style="--sd:0.5s" aria-label="3 stars">
+                <svg class="fb-star-svg" viewBox="0 0 24 24"><path class="fb-star-path" d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z" /></svg>
+                <span class="fb-star-glints" aria-hidden="true"></span>
+                <span class="fb-star-tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2.2 6.4L4.9 9L9.8 3.2" /></svg></span>
+              </button>
+              <button type="button" class="fb-star-btn" data-star="4" style="--sd:0.75s" aria-label="4 stars">
+                <svg class="fb-star-svg" viewBox="0 0 24 24"><path class="fb-star-path" d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z" /></svg>
+                <span class="fb-star-glints" aria-hidden="true"></span>
+                <span class="fb-star-tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2.2 6.4L4.9 9L9.8 3.2" /></svg></span>
+              </button>
+              <button type="button" class="fb-star-btn" data-star="5" style="--sd:1s" aria-label="5 stars">
+                <svg class="fb-star-svg" viewBox="0 0 24 24"><path class="fb-star-path" d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z" /></svg>
+                <span class="fb-star-glints" aria-hidden="true"></span>
+                <span class="fb-star-tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2.2 6.4L4.9 9L9.8 3.2" /></svg></span>
+              </button>
+            </div>
+
+            <p class="feedback-caption" id="feedback-caption"></p>
+            <input type="text" class="feedback-note-input" id="feedback-note-input" maxlength="100" placeholder="Add a quick note (optional)..." />
+            <button type="button" class="feedback-submit-btn" id="feedback-submit-btn" disabled>Submit Feedback</button>
+          </div>
+
+          <div class="feedback-done" id="feedback-done" hidden>
+            <div class="fb-stage-icon" id="fb-stage-icon"></div>
+            <h4 class="fb-done-title">Thanks for the Love!</h4>
+            <p class="fb-done-meta" id="fb-done-meta"></p>
+          </div>
+        </div>
+
+        <button type="button" id="new-order-btn" class="new-order-btn">Start Another Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modular JavaScript (load order matters) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/background.js" defer></script>
+  <script src="js/banners.js" defer></script>
+  <script src="js/billing.js" defer></script>
+  <script src="js/feedback.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/snow.js" defer></script>
+</body>
+</html>
